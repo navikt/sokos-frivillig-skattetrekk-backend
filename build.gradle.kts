@@ -18,14 +18,14 @@ repositories {
 }
 
 
-val toolsJacksonVersion = "3.2.4"
+val toolsJacksonVersion = "3.3.0"
 val jacksonAnnotationVersion = "2.23"
 val kotlinLoggingVersion = "3.0.5"
 val logbackVersion = "1.6.8"
 val logstashVersion = "9.0"
 val micrometerVersion = "1.18.0"
 val mockkVersion = "1.14.12"
-val ktorVersion = "3.6.1"
+val ktorVersion = "3.6.2"
 
 dependencies {
 
@@ -36,7 +36,7 @@ dependencies {
     implementation("io.ktor:ktor-server-status-pages:$ktorVersion")
     implementation("io.ktor:ktor-server-metrics-micrometer:$ktorVersion")
     implementation("com.auth0:jwks-rsa:0.24.2")
-    implementation("com.nimbusds:nimbus-jose-jwt:10.10")
+    implementation("com.nimbusds:nimbus-jose-jwt:10.11")
 
     implementation("io.ktor:ktor-client-cio:$ktorVersion")
     implementation("io.ktor:ktor-client-content-negotiation:$ktorVersion")
