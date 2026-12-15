@@ -24,12 +24,12 @@ val kotlinLoggingVersion = "3.0.5"
 val logbackVersion = "1.6.8"
 val logstashVersion = "9.0"
 val micrometerVersion = "1.18.0"
-val mockkVersion = "1.14.12"
+val mockkVersion = "1.14.13"
 val ktorVersion = "3.6.2"
 
 dependencies {
 
-    implementation(platform("io.netty:netty-bom:4.2.21.Final"))
+    implementation(platform("io.netty:netty-bom:4.2.22.Final"))
     implementation("io.ktor:ktor-server-netty:$ktorVersion")
     implementation("io.ktor:ktor-server-auth-jwt:$ktorVersion")
     implementation("io.ktor:ktor-server-content-negotiation:$ktorVersion")
