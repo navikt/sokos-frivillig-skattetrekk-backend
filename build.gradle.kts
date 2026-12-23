@@ -18,25 +18,25 @@ repositories {
 }
 
 
-val toolsJacksonVersion = "3.3.0"
+val toolsJacksonVersion = "3.3.1"
 val jacksonAnnotationVersion = "2.23"
 val kotlinLoggingVersion = "3.0.5"
 val logbackVersion = "1.6.8"
 val logstashVersion = "9.0"
 val micrometerVersion = "1.18.0"
-val mockkVersion = "1.14.12"
+val mockkVersion = "1.14.13"
 val ktorVersion = "3.6.2"
 
 dependencies {
 
-    implementation(platform("io.netty:netty-bom:4.2.21.Final"))
+    implementation(platform("io.netty:netty-bom:4.2.22.Final"))
     implementation("io.ktor:ktor-server-netty:$ktorVersion")
     implementation("io.ktor:ktor-server-auth-jwt:$ktorVersion")
     implementation("io.ktor:ktor-server-content-negotiation:$ktorVersion")
     implementation("io.ktor:ktor-server-status-pages:$ktorVersion")
     implementation("io.ktor:ktor-server-metrics-micrometer:$ktorVersion")
     implementation("com.auth0:jwks-rsa:0.24.2")
-    implementation("com.nimbusds:nimbus-jose-jwt:10.11")
+    implementation("com.nimbusds:nimbus-jose-jwt:10.11.1")
 
     implementation("io.ktor:ktor-client-cio:$ktorVersion")
     implementation("io.ktor:ktor-client-content-negotiation:$ktorVersion")
